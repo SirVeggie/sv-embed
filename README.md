@@ -24,7 +24,8 @@ To use a different cache location, set `EMBED_MODEL_CACHE_DIR` before starting t
 The default `pip install` pulls a CPU-only PyTorch build. For NVIDIA GPU inference, run `install-gpu.cmd`, which removes any existing CPU torch and installs the CUDA build:
 
 ```bash
-install-gpu.cmd
+install-gpu.cmd      # Windows
+./install-gpu.sh     # Linux (uv; cu132 by default, TORCH_INDEX=<url> for another CUDA build)
 ```
 
 If you install manually, uninstall the existing torch first or pip may keep the CPU build:
